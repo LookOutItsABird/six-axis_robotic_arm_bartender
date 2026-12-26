@@ -18,3 +18,12 @@ Six-Axis Robotic Arm Bartender
 - git add .
 - git commit -m "describe changes here"
 - git push
+
+## Hardware Architecture
+- Macbook
+- Teensy 4.1 Microcontroller
+- AS5600 Encoders
+- DM542 Stepper Drivers (for Nema 23, Nema 17)
+- A4988 Stepper Drivers (for Nema 14)
+
+## Software Architecture
