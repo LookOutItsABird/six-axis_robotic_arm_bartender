@@ -31,3 +31,6 @@ Six-Axis Robotic Arm Bartender
 - Machine Learning: Object Recognition, Image Segmentation
 - Classical Robotics: Inverse Kinematics, Collision Avoidance, Trajectory Generation, Motor Control
 - Python for perception and task planning, C++ for ROS2 and Teensy hardware interfaces
+
+## Program Flowchart
+![Program Flowchart](docs/images/ProgramFlowchart.png)
