@@ -1,4 +1,5 @@
 ## Overview
+![Alcoholic Bottles](docs/images/AlcoholicBottles.jpeg)
 Six-Axis Robotic Arm Bartender
 
 ## Creating a Branch
@@ -34,3 +35,6 @@ Six-Axis Robotic Arm Bartender
 
 ## Program Flowchart
 ![Program Flowchart](docs/images/ProgramFlowchart.png)
+
+## Gallery
+![Image Segmentation](docs/images/ImageSegmentation.jpg)
