@@ -25,5 +25,9 @@ Six-Axis Robotic Arm Bartender
 - AS5600 Encoders
 - DM542 Stepper Drivers (for Nema 23, Nema 17)
 - A4988 Stepper Drivers (for Nema 14)
+- Externally mounted RGB-D Camera
 
 ## Software Architecture
+- Machine Learning: Object Recognition, Image Segmentation
+- Classical Robotics: Inverse Kinematics, Collision Avoidance, Trajectory Generation, Motor Control
+- Python for perception and task planning, C++ for ROS2 and Teensy hardware interfaces
