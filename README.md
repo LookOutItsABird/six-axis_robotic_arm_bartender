@@ -38,3 +38,4 @@ Six-Axis Robotic Arm Bartender
 
 ## Gallery
 ![Image Segmentation](docs/images/ImageSegmentation.jpg)
+![RGB-D Pointcloud](docs/images/RGB-DPointcloud.jpg)
