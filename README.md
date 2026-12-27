@@ -42,3 +42,22 @@ Six-Axis Robotic Arm Bartender
 &nbsp;
 
 ![RGB-D Pointcloud](docs/images/RGB-DPointcloud.jpg)
+
+&nbsp;
+
+![MoveIt](docs/images/MoveIt.png)
+
+&nbsp;
+
+![MoveIt](docs/images/MoveIt.png)
+
+## Software Stack
+- ROS2: connects hardware and software using nodes and topics, in addition to offering pre-built packages for common robotics tasks such as mapping, navigation, motion planning, 3D visualization, and virtual simulation
+- YOLO Segmentation: add bounding boxes, class labels, confidence scores, pixel-level masks for computer vision within milliseconds (real-time object detection)
+- SAM: annotating custom dataset for the hundreds~thousands scale (technically unnecessary)
+- RViz: 2D image and 3D pointcloud visualizations
+- MoveIt: motion planning, manipulation, collision checking, and forward kinematics / inverse kinematics solving framework for ROS
+- OpenCV: image processing and camera calibration (ex: optical distortion, camera to base transformation, cropping and filtering images)
+- PyTorch: deep learning computational framework used during model training (may be basically completely abstracted away)
+- PlatformIO: programming Teensy microcontroller
+- MATLAB / Simulink for forward kinematics and inverse kinematics validation, workspace and singularity analysis, PID controller analysis, smooth trajectory and acceleration profile validation, dynamic simulations
