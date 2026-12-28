@@ -47,10 +47,6 @@ Six-Axis Robotic Arm Bartender
 
 ![MoveIt](docs/images/MoveIt.png)
 
-&nbsp;
-
-![MoveIt](docs/images/MoveIt.png)
-
 ## Software Stack
 - ROS2: connects hardware and software using nodes and topics, in addition to offering pre-built packages for common robotics tasks such as mapping, navigation, motion planning, 3D visualization, and virtual simulation
 - YOLO Segmentation: add bounding boxes, class labels, confidence scores, pixel-level masks for computer vision within milliseconds (real-time object detection)
@@ -61,3 +57,72 @@ Six-Axis Robotic Arm Bartender
 - PyTorch: deep learning computational framework used during model training (may be basically completely abstracted away)
 - PlatformIO: programming Teensy microcontroller
 - MATLAB / Simulink for forward kinematics and inverse kinematics validation, workspace and singularity analysis, PID controller analysis, smooth trajectory and acceleration profile validation, dynamic simulations
+
+## Repository Structure
+- firmware: low-level hardware control (compiled for ARM Cortex-M7 processor on Teensy microcontroller)
+- ros_workspaces: high-level robot operation (compiled for M1 processor on Macbook)
+- training: machine learning training
+
+
+
+robotic_bartender/
+│
+├── firmware/
+│   ├── main.cpp
+│   ├── encoder.cpp
+│   ├── stepper.cpp
+│   ├── joint_controller.cpp
+│   ├── trajectory.cpp
+│   ├── serial_protocol.cpp
+│   └── safety.cpp
+│
+├── ros2_ws/src/
+│   │
+│   ├── bartender_description/
+│   │   ├── urdf/
+│   │   └── meshes/
+│   │
+│   ├── bartender_hardware/
+│   │   ├── hardware_interface.cpp
+│   │   └── serial_interface.cpp
+│   │
+│   ├── bartender_moveit_config/
+│   │   ├── config/
+│   │   └── launch/
+│   │
+│   ├── bartender_perception/
+│   │   ├── detect_objects.py
+│   │   ├── process_pointcloud.py
+│   │   ├── estimate_pose.py
+│   │   ├── camera_calibration.py
+│   │   ├── visualize_detections.py
+│   │   └── models/
+│   │       └── best.pt
+│   │
+│   ├── bartender_grasping/
+│   │   ├── generate_grasps.py
+│   │   └── evaluate_grasps.py
+│   │
+│   ├── bartender_manipulation/
+│   │   ├── motion_planner.py
+│   │   ├── gripper_controller.py
+│   │   ├── pick_and_place.py
+│   │   ├── pouring_planner.py
+│   │   ├── pouring_controller.py
+│   │   └── planning_scene.py
+│   │
+│   ├── bartender_task/
+│   │   ├── state_machine.py
+│   │   └── drink_server.py
+│   │
+│   └── bartender_bringup/
+│       └── launch/
+│
+├── training/
+│   ├── capture_images.py
+│   ├── sam_segmenter.py
+│   ├── train_yolo.py
+│   ├── train_flow_model.py
+│   └── dataset/
+│
+└── README.md
